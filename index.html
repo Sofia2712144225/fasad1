@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Фасадные работы под ключ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">ФасадПрофи</a>
+
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="blog.html">Статья</a>
+      </nav>
+
+      <button class="btn btn--primary" id="openPopup">Оставить заявку</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1>Фасадные работы под ключ</h1>
+          <p>
+            Выполняем ремонт, утепление и отделку фасадов частных домов, коттеджей и коммерческих зданий.
+            Гарантируем аккуратность, соблюдение сроков и качественный результат.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--dark" href="services.html">Смотреть услуги</a>
+            <button class="btn btn--outline" id="openPopup2">Получить консультацию</button>
+          </div>
+        </div>
+
+        <div class="hero__image">
+          <img src="https://images.unsplash.com/photo-1565019011521-4f4c0f2c1f56?auto=format&fit=crop&w=900&q=80" alt="Фасадные работы" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Наши преимущества</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Опытные мастера" />
+            <h3>Опытные мастера</h3>
+            <p>Работаем с фасадами любой сложности и знаем, как добиться долговечного результата.</p>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Качественные материалы" />
+            <h3>Качественные материалы</h3>
+            <p>Используем проверенные решения для утепления, отделки и защиты фасада от влаги.</p>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=800&q=80" alt="Гарантия" />
+            <h3>Гарантия</h3>
+            <p>Предоставляем гарантию на выполненные работы и соблюдаем строительные нормы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray">
+      <div class="container">
+        <h2 class="section__title">Карусель объектов</h2>
+
+        <div class="carousel">
+          <button class="carousel__btn" id="prevBtn">‹</button>
+
+          <div class="carousel__track" id="carouselTrack">
+            <div class="carousel__slide active">
+              <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80" alt="Объект 1" />
+            </div>
+            <div class="carousel__slide">
+              <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80" alt="Объект 2" />
+            </div>
+            <div class="carousel__slide">
+              <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80" alt="Объект 3" />
+            </div>
+          </div>
+
+          <button class="carousel__btn" id="nextBtn">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container content">
+        <h2 class="section__title">О компании</h2>
+        <p>
+          Мы выполняем фасадные работы под ключ: утепление, штукатурку, покраску, монтаж декоративных элементов,
+          восстановление повреждённых участков и защитную обработку поверхностей.
+        </p>
+        <p>
+          Наш подход строится на тщательном осмотре объекта, подборе подходящей технологии и качественном выполнении
+          каждого этапа работ. Это помогает увеличить срок службы фасада и улучшить внешний вид здания.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 ФасадПрофи. Фасадные работы под ключ.</p>
+    </div>
+  </footer>
+
+  <div class="popup" id="popup">
+    <div class="popup__content">
+      <button class="popup__close" id="closePopup">×</button>
+      <h2>Оставить заявку</h2>
+      <form class="form">
+        <input type="text" placeholder="Ваше имя" required />
+        <input type="tel" placeholder="Телефон" required />
+        <textarea placeholder="Опишите задачу" rows="4"></textarea>
+        <button type="submit" class="btn btn--primary">Отправить</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
